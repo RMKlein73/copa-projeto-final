@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganhador da copa</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Portal da seleção de portugal</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Seleção</a></li>
+            <li><a href="tabela.html">Eliminatórias</a></li>
+            <li><a href="torcedores.html">Torcedor</a></li>
+            <li><button id="btn-tema" onclick="alternarTema()">Modo Claro</button></li>
+        </ul>
+    </nav>
+    
+    <div class="fundo-simples"></div>
+    
+    <h1 id="titulo_copa" onclick="mudar_texto()" onmouseover="mudar_cor()" onmouseout="restaurar_cor()">Portugal</h1>
+    <h2>Rumo a primeira copa!</h2>
+    
+    <p id="curiosidade_copa" ondblclick="alternarCuriosidade()" style="cursor: pointer; user-select: none;">Cristiano Ronaldo é o maior artilheiro da história das seleções nacionais de futebol, superando a marca de 130 gols marcados por Portugal!</p>
+    
+    <img src="https://assets.goal.com/images/v3/bltd2717f2869b72a21/crop/MM5DINJWGA5DENJWGU5G433XMU5DENJQHI3TM===/GettyImages-2240662995.jpg?auto=webp&format=pjpg&width=640&quality=60" alt="Seleção de Portugal">
+    
+    <h4>Jogadores Convocados</h4>
+    <ol style="text-align: left;">
+        <li>Diogo Costa (Porto – Portugal)</li>
+        <li>José Sá (Wolverhampton – Inglaterra)</li>
+        <li>Rui Silva (Sporting – Portugal)</li>
+        <li>Ricardo Velho (Gençlerbirligli – Turquia)</li>
+        <li>Diogo Dalot (Manchester United – Inglaterra)</li>
+        <li>Matheus Nunes (Manchester City – Inglaterra)</li>
+        <li>Nélson Semedo (Fenerbahce – Turquia)</li>
+        <li>João Cancelo (Barcelona – Espanha)</li>
+        <li>Nuno Mendes (Paris Saint-Germain – França)</li>
+        <li>Gonçalo Inácio (Sporting – Portugal)</li>
+        <li>Renato Veiga (Villarreal – Espanha)</li>
+        <li>Rúben Dias (Manchester City – Inglaterra)</li>
+        <li>Tomás Araújo (Benfica – Portugal)</li>
+        <li>Rúben Neves (Al-Hilal – Arábia Saudita)</li>
+        <li>Samuel Costa (Mallorca – Espanha)</li>
+        <li>João Neves (Paris Saint-Germain – França)</li>
+        <li>Vitinha (Paris Saint-Germain – França)</li>
+        <li>Bruno Fernandes (Manchester United – Inglaterra)</li>
+        <li>Bernardo Silva (Manchester City – Inglaterra)</li>
+        <li>João Félix (Al-Nassr – Arábia Saudita)</li>
+        <li>Francisco Trincão (Sporting – Portugal)</li>
+        <li>Cristiano Ronaldo (Al-Nassr – Arábia Saudita)</li>
+        <li>Rafael Leão (Milan – Itália)</li>
+    </ol>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Torcedor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Portal da seleção de Portugal</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Seleção</a></li>
+            <li><a href="tabela.html">Eliminatórias</a></li>
+            <li><a href="torcedores.html">Torcedor</a></li>
+            <li><button id="btn-tema" onclick="alternarTema()">Modo Claro</button></li>
+        </ul>
+    </nav>
+
+    <div class="fundo-simples"></div>
+
+    <form action="resultado.html" method="get">
+        <label for="name">Nome Completo:</label>  
+        <input id="name" name="nome" type="text" placeholder="Nome Completo" onfocus="campoFoco(this)" onblur="campoDesfoco(this)" onkeyup="capitalizarNome(this)" required>
+        
+        <label for="date">Data de Nascimento:</label>   
+        <input id="date" name="data_nascimento" type="date" onfocus="campoFoco(this)" onblur="campoDesfoco(this)" required>
+        
+        <label for="email">E-mail:</label>  
+        <input id="email" name="email" type="email" placeholder="E-mail" onfocus="campoFoco(this)" onblur="campoDesfoco(this)" required>
+        
+        <label for="selecao">Seleção Favorita:</label>
+        <select id="selecao" name="selecao" onchange="alertarSelecao(this)">
+            <option value="Portugal">Portugal</option>
+        </select>
+        
+        <label for="jogador">Jogador Favorito:</label>
+        <select id="jogador" name="jogador">
+            <option value="Diogo Costa">Diogo Costa</option>
+            <option value="Bruno Fernandes">Bruno Fernandes</option>
+            <option value="Bernardo Silva">Bernardo Silva</option>
+            <option value="Cristiano Ronaldo">Cristiano Ronaldo</option>
+            <option value="Rafael Leão">Rafael Leão</option>
+            <option value="João Félix">João Félix</option>
+        </select>
+        
+        <button type="submit" class="meu-botao">Enviar</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

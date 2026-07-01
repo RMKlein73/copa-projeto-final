@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Portal da seleção de portugal</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Seleção</a></li>
+            <li><a href="tabela.html">Eliminatórias</a></li>
+            <li><a href="torcedores.html">Torcedor</a></li>
+            <li><button id="btn-tema" onclick="alternarTema()">Modo Claro</button></li>
+        </ul>
+    </nav>
+    
+    <div class="fundo-simples"></div>
+    
+    <table>
+        <caption>Eliminatorias</caption>
+        <thead>
+            <tr>
+                <th>Seleção</th>
+                <th>Pontos</th>
+                <th>Vitórias</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td onmouseover="destacarClassificado(this)" onmouseout="resetarEstilo(this)">Portugal</td>
+                <td>10</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td onmouseover="destacarClassificado(this)" onmouseout="resetarEstilo(this)">Argentina</td>
+                <td>8</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>França</td>
+                <td>7</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>Brasil</td>
+                <td>6</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td onmouseover="destacarUltimo(this)" onmouseout="resetarEstilo(this)">Espanha</td>
+                <td>4</td>
+                <td>3</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
